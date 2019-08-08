@@ -1,5 +1,8 @@
 
- # adresses twitter de la promo
+ # adresses twitter de la promo:
+
+**https://twitter.com/madebeaune**
+**https://twitter.com/HachemiHarizi**
 
 * https://twitter.com/Ant_Gonz14
 * https://twitter.com/dev_amandine
@@ -23,6 +26,6 @@
 * https://twitter.com/OLetendart
 * https://twitter.com/JulienFrenoy
 * https://twitter.com/machartdev
-* https://twitter.com/HachemiHarizi
+
 * https://twitter.com/ARTMESSIA
 * https://twitter.com/NG80798309
