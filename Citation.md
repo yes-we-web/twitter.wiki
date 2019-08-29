@@ -1,4 +1,4 @@
-Citation :
+Citation :  
 L'innovation, c'est une situation qu'on choisit parce qu'on a une passion brûlante pour quelque chose. "Steve Jobs"
 
 Cookie : Anciennement petit gâteau sucré, qu'on acceptait avec plaisir. Aujourd'hui : petit fichier informatique drôlement salé, qu'il faut refuser avec véhémence. "Luc Fayard"
